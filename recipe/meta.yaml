@@ -1,4 +1,4 @@
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ggsurvfit_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggsurvfit/ggsurvfit_{{ version }}.tar.gz
-  sha256: 99d2381eab75699450d6fe2fe134ce33f581bb87b4e6bb58ce375b8d0d9d2e36
+  sha256: 4657829bef440a9711eee0523f74d348708c6934a720182ce5b5497ab46bb18a
 
 build:
   number: 0
@@ -57,8 +57,8 @@ about:
   dev_url: https://github.com/ddsjoberg/ggsurvfit
   doc_url: https://www.danieldsjoberg.com/ggsurvfit/reference/index.html
   license: MIT
-  summary: Ease the creation of time-to-event (i.e. survival) endpoint figures. The modular functions create figures ready for publication. Each of the functions that add to or modify the figure are written as proper 'ggplot2' geoms or stat methods, allowing the functions from this package to be combined with any function
-    or customization from 'ggplot2' and other 'ggplot2' extension packages.
+  summary: Ease the creation of time-to-event (i.e. survival) endpoint figures. The modular functions create figures ready for publication. Each of the functions that add to or modify the figure are written as proper 'ggplot2' geoms or stat methods, allowing the functions from this package to be combined with any 
+    function or customization from 'ggplot2' and other 'ggplot2' extension packages.
   license_family: MIT
   license_file:
     - {{ environ["PREFIX"] }}/lib/R/share/licenses/MIT
