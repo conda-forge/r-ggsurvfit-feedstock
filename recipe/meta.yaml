@@ -3,7 +3,7 @@
 
 package:
   name: r-ggsurvfit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4657829bef440a9711eee0523f74d348708c6934a720182ce5b5497ab46bb18a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
